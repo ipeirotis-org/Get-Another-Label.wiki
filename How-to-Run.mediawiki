@@ -1,0 +1,90 @@
+#summary How to run the get-another-label application
+
+= Introduction =
+
+The algorithm is a variation of the expectation-maximization algorithm of Dawid and Skene from the paper: _Maximum Likelihood Estimation of Observer Error-Rates Using the EM Algorithm, Applied Statistics, Vol. 28, No. 1. (1979), pp. 20-28_. The algorithm runs in rounds, performing the following steps in each round:
+
+ # Using the labels given by multiple workers, estimate the most likely "correct" label for each object.
+ # Based on the estimated correct answer for each object, compute the error rates for each worker.
+ # Taking into consideration the error rates for each worker, recompute the most likely "correct" label for each object.
+ # Go to step 2
+
+== Changes from the original algorithm ==
+
+A few key differences with the original algorithm:
+
+ *  When evaluating the quality of a worker (i.e., its own confusion matrix) we compare the labels assigned by the worker with the "most probable" category of the object. However, unlike the original Dawid-Skene, we do not take into consideration the labels of the worker in determining the category of the object but we use only the labels assigned by the other workers that labeled this object.
+ *  We compute scalar quality metrics that are based on the expected cost of the misclassifications of the workers; these metrics are normalized to be between 0 and 1, and take into consideration the different costs of the misclassification decisions.
+ *  We give the ability to have fixed prior values for the categories, instead of defining the priors in a maximum likelihood manner by the data
+ *  We allow the inclusion of "gold" data, which are objects that have immutable categories that are not being modified by the algorithm but are used to evaluate workers. (This makes the algorithm "semi"-supervised instead of completely unsupervised.)
+
+
+
+= Running the program =
+
+First download the jar file from http://code.google.com/p/get-another-label/downloads/list
+
+To run the program, type:
+
+<pre>java -jar getanotherlabel.jar <categoriesfile> <inputfile> <correctfile> <costfile> <iterations></pre>
+
+See below for the meaning of the parameters
+
+=== categoriesfile ===
+
+categoriesfile = A text file that contains the list of categories used to annotate the objects, one category per line.
+
+The categoriesfile can also be used to define the prior values for the different categories, instead of letting the priors be defined by the data. In that case, it becomes a tab-separated file and each line has the form <pre>category<tab>prior</pre>  where: 
+              * `category` is the name of the category
+              * `prior` is a number from 0 to 1, indicating the prior probability of observing this category in the data
+              * `<tab`> is the tab character
+
+=== inputfile ===
+
+inputfile = A plain tab-separated text file containing the labels assigned by the workers.
+              Each line has the form 
+              <pre>workerid<tab>objectid<tab>assigned_label</pre>
+              where: 
+              * `workerid` is the id of the worker that assigned the label
+              * `objectid` is the id of the object that has been labeled
+              * `assigned_label` is the label assigned by workerid to objectid
+              * `<tab`> is the tab character
+
+For example, if we have an adult-image detection task, where workers mark a website as 
+X-rated or G-rated, then we may have the entries:
+
+A4AD9ZMVU9SVA http://sex-mission.com X<br>
+A1PXXEOGQ76RNJ http://sidestep.com G<br>
+A30WOL8QA55HR2 http://sunnyfun.com G<br>
+A3AY01XG3S0N6G http://postexgfs.com X<br>
+A30WOL8QA55HR2 http://google.com G<br>
+
+=== correctfile ===
+
+correctfile = A plain tab-separated text file containing the correct labels for some of the objects in the data. Having some pre-labeled data helps in better estimating the quality of the workers and, in turn, the correct labels for the objects for which we do not have the correct label.
+              Each line has the form 
+              <pre>objectid<tab>correct_label</pre>
+              where: 
+              * `objectid` is the id of the object that has been labeled
+              * `correct_label` is the correct label for objectid
+              * `<tab`> is the tab character
+
+=== costfile ===
+
+costfile = A plain tab-separated text file the classification costs of classifying an object that belongs to a category A into a category B. 
+              Each line has the form 
+              <pre>correct_class<tab>classified_class<tab>classification_cost</pre>
+              where: 
+              * `correct_class` is the correct class of the object
+              * `classified_class` is the class in which the object is classified
+              * `classification_cost` is the cost of classifying an object from `correct_class` into `classified_class`
+              * `<tab`> is the tab character
+
+
+
+=== iterations ===
+
+
+
+
+Usually a small number of iterations is enough to detect the error rate of each worker. For usual quality of labels obtained through Mechanical Turk, it is typically ok to set `iterations` to 10.

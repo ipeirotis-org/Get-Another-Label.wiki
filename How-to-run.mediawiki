@@ -1,8 +1,11 @@
 == First approximation ==
 Open [GetAnotherLabel web version](http://23.21.128.180:8080/GetAnotherLabel/rest/compute/formOne)
 === Fill fields ===
+Please chose more appropriate way among manual and filling and filling from file.
 ==== Manually ====
+Be aware that as delimeter between words the symbol TAB is expected, spaces between words are not counted
 *Categories* 
+
 Iterations*
 ==== From File ====
 

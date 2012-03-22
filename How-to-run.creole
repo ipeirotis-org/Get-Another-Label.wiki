@@ -1,0 +1,20 @@
+== First approximation
+Please open [[http://23.21.128.180:8080/GetAnotherLabel/rest/compute/formOne|Get Another Label web version]]
+=== Fill fields
+Please chose more appropriate way among manual and filling from the file.
+==== Manually
+Be aware that as {{{delimeter}}}between words the {{{symbol TAB}}} is expected, spaces between words are not counted.
+May be root of the problem because they looks similar, and it is impossible to type in html, only paste.
+==== From File
+Chose among 2 examples below or invent own input data, save to file and then upload. Please remember that after you upload once content will be the same even if you will try to select file again. File will be uploaded only if field is empty.
+== Examples
+=== Correct data for Porn/NotPorn example
+*https://github.com/jattenberg/DSaS/blob/master/data/test-categories.txt
+*https://github.com/jattenberg/DSaS/blob/master/data/test-unlabeled.txt
+*https://github.com/jattenberg/DSaS/blob/master/data/test-labeled.txt
+*https://github.com/jattenberg/DSaS/blob/master/data/test-costs.txt
+=== Correct data for Chess example
+*https://github.com/jattenberg/DSaS/blob/master/data/chess-test-categories.txt
+*https://github.com/jattenberg/DSaS/blob/master/data/chess-test-unlabeled.txt
+*https://github.com/jattenberg/DSaS/blob/master/data/chess-test-labeled.txt
+*https://github.com/jattenberg/DSaS/blob/master/data/chess-test-costs.txt

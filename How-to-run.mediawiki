@@ -1,12 +1,21 @@
 == First approximation ==
 Open [GetAnotherLabel web version](http://23.21.128.180:8080/GetAnotherLabel/rest/compute/formOne)
 === Fill fields ===
-Please chose more appropriate way among manual and filling and filling from file.
+Please chose more appropriate way among manual and filling from the file.
 ==== Manually ====
-Be aware that as delimeter between words the symbol TAB is expected, spaces between words are not counted
-*Categories* 
-
-Iterations*
+Be aware that as delimeter between words the symbol TAB is expected, spaces between words are not counted.
+*Correct data for [Porn/NotPorn] example:
+**Categories
+**Iterations
+**Unlabeled Examples
+**"Gold" Answers
+**Classification Costs
+*Correct data for **Chess** example:
+**Categories
+**Iterations
+**Unlabeled Examples
+**"Gold" Answers
+**Classification Costs
 ==== From File ====
 
 == Examples ==

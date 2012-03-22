@@ -6,7 +6,10 @@ Please chose more appropriate way among manual and filling from the file.
 Be aware that as delimeter between words the symbol TAB is expected, spaces between words are not counted.
 *Correct data for [Porn/NotPorn] example:
 **Categories
+porn	0.5
+notporn	0.5
 **Iterations
+10
 **Unlabeled Examples
 **"Gold" Answers
 **Classification Costs

@@ -28,53 +28,42 @@ See below for the meaning of the parameters
 
 === categoriesfile ===
 
-categoriesfile = A text file that contains the list of categories used to annotate the objects, one category per line.
-
-The categoriesfile can also be used to define the prior values for the different categories, instead of letting the priors be defined by the data. In that case, it becomes a tab-separated file and each line has the form '''<nowiki>category<tab>prior</nowiki>'''  where: 
+A text file that contains the list of categories used to annotate the objects, one category per line. The categoriesfile can ''optionally'' be used to define the prior values for the different categories, instead of letting the priors be defined by the data. In that case, it becomes a tab-separated file and each line has the form '''<nowiki>category<tab>prior</nowiki>'''  where: 
 * ''category'' is the name of the category
-* ''prior'' is a number from 0 to 1, indicating the prior probability of observing this category in the data
+* ''prior'' is a number from 0 to 1, indicating the prior probability of observing this category in the data (''this is optional'')
 * ''<nowiki><tab></nowiki>'' is the tab character
 
 === inputfile ===
 
 inputfile = A plain tab-separated text file containing the labels assigned by the workers. Each line has the form '''<nowiki>workerid<tab>objectid<tab>assigned_label</nowiki>''' where: 
-* workerid is the id of the worker that assigned the label
-* objectid is the id of the object that has been labeled
-* assigned_label is the label assigned by workerid to objectid
-* <nowiki><tab></nowiki> is the tab character
+* ''workerid'' is the id of the worker that assigned the label
+* ''objectid'' is the id of the object that has been labeled
+* ''assigned_label'' is the label assigned by workerid to objectid
+* ''<nowiki><tab></nowiki>'' is the tab character
 
-For example, if we have an adult-image detection task, where workers mark a website as 
-X-rated or G-rated, then we may have the entries:
+For example, if we have an adult-image detection task, where workers mark a website as X-rated or G-rated, then we may have the entries:
 
- A4AD9ZMVU9SVA<tab>http://sex-mission.com<tab>X 
- A1PXXEOGQ76RNJ<tab>http://sidestep.com<tab>G 
- A30WOL8QA55HR2<tab>http://sunnyfun.com<tab>G 
- A3AY01XG3S0N6G<tab>http://postexgfs.com<tab>X 
- A30WOL8QA55HR2<tab>http://google.com<tab>G
+ A4AD9ZMVU9SVA	http://sex-mission.com	X 
+ A1PXXEOGQ76RNJ	http://sidestep.com	G 
+ A30WOL8QA55HR2	http://sunnyfun.com	G 
+ A3AY01XG3S0N6G	http://postexgfs.com	X 
+ A30WOL8QA55HR2	http://google.com	G
 
 === correctfile ===
 
 correctfile = A plain tab-separated text file containing the correct labels for some of the objects in the data. Having some pre-labeled data helps in better estimating the quality of the workers and, in turn, the correct labels for the objects for which we do not have the correct label. Each line has the form '''<nowiki>objectid<tab>correct_label</nowiki>''' where: 
-* `objectid` is the id of the object that has been labeled
-* `correct_label` is the correct label for objectid
-* `<tab`> is the tab character
+* ''objectid'' is the id of the object that has been labeled
+* ''correct_label'' is the correct label for objectid
+* ''<nowiki><tab></nowiki>'' is the tab character
 
 === costfile ===
 
-costfile = A plain tab-separated text file the classification costs of classifying an object that belongs to a category A into a category B. 
-              Each line has the form 
-              <pre>correct_class<tab>classified_class<tab>classification_cost</pre>
-              where: 
-* `correct_class` is the correct class of the object
-* `classified_class` is the class in which the object is classified
-* `classification_cost` is the cost of classifying an object from `correct_class` into `classified_class`
-* `<tab`> is the tab character
-
-
+costfile = A plain tab-separated text file the classification costs of classifying an object that belongs to a category A into a category B. Each line has the form '''<nowiki>correct_class<tab>classified_class<tab>classification_cost</nowiki>''' where: 
+* ''correct_class'' is the correct class of the object
+* ''classified_class'' is the class in which the object is classified
+* ''classification_cost'' is the cost of classifying an object from `correct_class` into `classified_class`
+* ''<nowiki><tab></nowiki>'' is the tab character
 
 === iterations ===
-
-
-
 
 Usually a small number of iterations is enough to detect the error rate of each worker. For usual quality of labels obtained through Mechanical Turk, it is typically ok to set `iterations` to 10.

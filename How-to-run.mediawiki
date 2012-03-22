@@ -1,10 +1,10 @@
 == First approximation ==
 Open [GetAnotherLabel web version](http://23.21.128.180:8080/GetAnotherLabel/rest/compute/formOne)
 === Fill fields ===
-
-Press "Compute"
-
-=== You can fill each field from the file ===
+==== Manually ====
+*Categories* 
+Iterations*
+==== From File ====
 
 == Examples ==
 

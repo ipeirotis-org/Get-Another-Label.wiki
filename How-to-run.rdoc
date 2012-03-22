@@ -9,5 +9,5 @@ May be root of the problem because they looks similar
 Chose among 2 examples below or invent own input data, save to file and then upload. Please remember that after you upload once content will be the same even if you will try to select file again. File will be uploaded only if field is empty.
 == Examples ==
 
-1. Correct data for ((*Porn/NotPorn*)) example
-2. Correct data for ((*Chess*)) example
+1. Correct data for *Porn/NotPorn* example
+2. Correct data for *Chess* example

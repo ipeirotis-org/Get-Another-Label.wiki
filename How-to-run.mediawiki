@@ -1,10 +1,10 @@
 == First approximation ==
-1. Open [GetAnotherLabel web version](http://23.21.128.180:8080/GetAnotherLabel/rest/compute/formOne)
-2. fill fields
-3. press "Compute"
+Open [GetAnotherLabel web version](http://23.21.128.180:8080/GetAnotherLabel/rest/compute/formOne)
+=== Fill fields ===
 
+Press "Compute"
 
-You can fill each field from the file
+=== You can fill each field from the file ===
 
 == Examples ==
 

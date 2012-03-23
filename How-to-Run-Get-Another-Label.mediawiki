@@ -35,31 +35,31 @@ A plain tab-separated text file containing the labels assigned by the workers. E
 
 For example, if we have five workers that label websites as porn or not, then the file with the labels assigned by the workers will look similar to this:
 
- worker1	http://sex-mission.com	porn
  worker1	http://sunnyfun.com	porn
- worker1	http://postexgfs.com	porn
+ worker1	http://sex-mission.com	porn
  worker1	http://google.com	porn
  worker1	http://youporn.com	porn
- worker2	http://sex-mission.com	notporn
- worker2	http://sunnyfun.com	porn
- worker2	http://postexgfs.com	notporn
- worker2	http://google.com	porn
+ worker1	http://yahoo.com	porn
+ worker2	http://sunnyfun.com	notporn
+ worker2	http://sex-mission.com	porn
+ worker2	http://google.com	notporn
  worker2	http://youporn.com	porn
- worker3	http://sex-mission.com	notporn
- worker3	http://sunnyfun.com	porn
- worker3	http://postexgfs.com	notporn
- worker3	http://google.com	porn
- worker3	http://youporn.com	notporn
- worker4	http://sex-mission.com	notporn
- worker4	http://sunnyfun.com	porn
- worker4	http://postexgfs.com	notporn
- worker4	http://google.com	porn
- worker4	http://youporn.com	notporn
- worker5	http://sex-mission.com	porn
- worker5	http://sunnyfun.com	notporn
- worker5	http://postexgfs.com	porn
- worker5	http://google.com	notporn
- worker5	http://youporn.com	porn
+ worker2	http://yahoo.com	porn
+ worker3	http://sunnyfun.com	notporn
+ worker3	http://sex-mission.com	porn
+ worker3	http://google.com	notporn
+ worker3	http://youporn.com	porn
+ worker3	http://yahoo.com	notporn
+ worker4	http://sunnyfun.com	notporn
+ worker4	http://sex-mission.com	porn
+ worker4	http://google.com	notporn
+ worker4	http://youporn.com	porn
+ worker4	http://yahoo.com	notporn
+ worker5	http://sunnyfun.com	porn
+ worker5	http://sex-mission.com	notporn
+ worker5	http://google.com	porn
+ worker5	http://youporn.com	notporn
+ worker5	http://yahoo.com	porn
 
 === correctfile ===
 
@@ -70,8 +70,8 @@ A plain tab-separated text file containing the correct labels for some of the ob
 
 For example, if we checked the first two URLs from the site above and we have an authoritative judgement about their category, we can have a file
 
- http://sex-mission.com	notporn
- http://sunnyfun.com	porn
+ http://sex-mission.com	porn
+ http://sunnyfun.com	notporn
 
 === costfile ===
 

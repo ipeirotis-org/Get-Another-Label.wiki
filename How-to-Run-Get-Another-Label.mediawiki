@@ -6,7 +6,13 @@ To run the program, type:
 
  java -jar getanotherlabel.jar <categoriesfile> <inputfile> <correctfile> <costfile> <iterations> 
 
-See below for the meaning of the parameters
+If you want to use the example data that we distribute with the code, you can type:
+
+ java -jar getanotherlabel.jar data/test-categories.txt test-unlabeled.txt data/test-labeled.txt data/test-costs.txt 10 
+
+The outcome of the algorithm is saved in the '''results''' folder.
+
+See below for the meaning of the parameters.
 
 === categoriesfile ===
 
@@ -81,6 +87,20 @@ AA plain tab-separated text file the classification costs of classifying an obje
 * ''classified_class'' is the class in which the object is classified
 * ''classification_cost'' is the cost of classifying an object from `correct_class` into `classified_class`
 * ''<nowiki><tab></nowiki>'' is the tab character
+
+If we want to assign equal costs to the misclassification decisions, then the file could look like this:
+
+ porn	porn	0
+ notporn	notporn	0
+ porn	notporn	1
+ notporn	porn	1
+
+If we want to assign '''unequal'' costs to the misclassification decisions, we can do that by changing the costs. For example, if it is much worse to classify a porn page as notporn, we can assign a cost of 5 there, and keep the cost of misclassifying a notporn as porn to 1. Then the file could look like this:
+
+ porn	porn	0
+ notporn	notporn	0
+ porn	notporn	5
+ notporn	porn	1
 
 === iterations ===
 

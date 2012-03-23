@@ -15,6 +15,11 @@ A text file that contains the list of categories used to annotate the objects, o
 * ''prior'' is a number from 0 to 1, indicating the prior probability of observing this category in the data (''this is optional'')
 * ''<nowiki><tab></nowiki>'' is the tab character
 
+For example, if we have an adult website detection task, with two categories (''porn'' and ''notporn''), and we decide to put the priors to be equal to each ther, the file will be:
+
+ porn	0.5
+ notporn	0.5
+
 === inputfile ===
 
 A plain tab-separated text file containing the labels assigned by the workers. Each line has the form '''<nowiki>workerid<tab>objectid<tab>assigned_label</nowiki>''' where: 
@@ -23,13 +28,35 @@ A plain tab-separated text file containing the labels assigned by the workers. E
 * ''assigned_label'' is the label assigned by workerid to objectid
 * ''<nowiki><tab></nowiki>'' is the tab character
 
-For example, if we have an adult-image detection task, where workers mark a website as X-rated or G-rated, then we may have the entries:
+For example, if we have five workers that label websites as porn or not, then the file with the labels assigned by the workers will look similar to this:
 
- A4AD9ZMVU9SVA	http://sex-mission.com	X 
- A1PXXEOGQ76RNJ	http://sidestep.com	G 
- A30WOL8QA55HR2	http://sunnyfun.com	G 
- A3AY01XG3S0N6G	http://postexgfs.com	X 
- A30WOL8QA55HR2	http://google.com	G
+ worker1	http://sex-mission.com	porn
+ worker1	http://sunnyfun.com	porn
+ worker1	http://postexgfs.com	porn
+ worker1	http://google.com	porn
+ worker1	http://youporn.com	porn
+ worker2	http://sex-mission.com	notporn
+ worker2	http://sunnyfun.com	porn
+ worker2	http://postexgfs.com	notporn
+ worker2	http://google.com	porn
+ worker2	http://youporn.com	porn
+ worker3	http://sex-mission.com	notporn
+ worker3	http://sunnyfun.com	porn
+ worker3	http://postexgfs.com	notporn
+ worker3	http://google.com	porn
+ worker3	http://youporn.com	notporn
+ worker4	http://sex-mission.com	notporn
+ worker4	http://sunnyfun.com	porn
+ worker4	http://postexgfs.com	notporn
+ worker4	http://google.com	porn
+ worker4	http://youporn.com	notporn
+ worker5	http://sex-mission.com	porn
+ worker5	http://sunnyfun.com	notporn
+ worker5	http://postexgfs.com	porn
+ worker5	http://google.com	notporn
+ worker5	http://youporn.com	porn
+
+
 
 === correctfile ===
 

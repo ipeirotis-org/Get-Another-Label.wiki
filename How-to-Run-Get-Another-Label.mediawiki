@@ -68,11 +68,12 @@ A plain tab-separated text file containing the correct labels for some of the ob
 * ''correct_label'' is the correct label for objectid
 * ''<nowiki><tab></nowiki>'' is the tab character
 
-For example, if we checked the first two URLs from the site above and we have an authoritative judgement about their category, we can have a file
+For example, if we checked the first two URLs from the site above and we have an authoritative judgement about their category, we can have a file such as this:
 
  http://sex-mission.com	porn
  http://sunnyfun.com	notporn
 
+Note that it is '''not''' necessary to have any data in this file.
 === costfile ===
 
 AA plain tab-separated text file the classification costs of classifying an object that belongs to a category A into a category B. Each line has the form '''<nowiki>correct_class<tab>classified_class<tab>classification_cost</nowiki>''' where: 

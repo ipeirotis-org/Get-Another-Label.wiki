@@ -1,6 +1,6 @@
 == Running the program ==
 
-First download the jar file from http://code.google.com/p/get-another-label/downloads/list
+First download the jar file from https://github.com/ipeirotis/Get-Another-Label/tree/master/lib
 
 To run the program, type:
 
@@ -15,10 +15,15 @@ A text file that contains the list of categories used to annotate the objects, o
 * ''prior'' is a number from 0 to 1, indicating the prior probability of observing this category in the data (''this is optional'')
 * ''<nowiki><tab></nowiki>'' is the tab character
 
-For example, if we have an adult website detection task, with two categories (''porn'' and ''notporn''), and we decide to put the priors to be equal to each ther, the file will be:
+For example, if we have an adult website detection task, with two categories (''porn'' and ''notporn''), and we decide to put the priors to be equal to each other, the file will be:
 
  porn	0.5
  notporn	0.5
+
+If we do not want to specify the priors but rather let them be estimated from the data (in a maximum likelihood manner) then the file will be:
+
+ porn
+ notporn
 
 === inputfile ===
 
@@ -56,14 +61,17 @@ For example, if we have five workers that label websites as porn or not, then th
  worker5	http://google.com	notporn
  worker5	http://youporn.com	porn
 
-
-
 === correctfile ===
 
 A plain tab-separated text file containing the correct labels for some of the objects in the data. Having some pre-labeled data helps in better estimating the quality of the workers and, in turn, the correct labels for the objects for which we do not have the correct label. Each line has the form '''<nowiki>objectid<tab>correct_label</nowiki>''' where: 
 * ''objectid'' is the id of the object that has been labeled
 * ''correct_label'' is the correct label for objectid
 * ''<nowiki><tab></nowiki>'' is the tab character
+
+For example, if we checked the first two URLs from the site above and we have an authoritative judgement about their category, we can have a file
+
+ http://sex-mission.com	notporn
+ http://sunnyfun.com	porn
 
 === costfile ===
 

@@ -8,7 +8,7 @@ To run the program, type:
 
 If you want to use the example data that we distribute with the code, you can type:
 
- java -jar getanotherlabel.jar data/test-categories.txt test-unlabeled.txt data/test-labeled.txt data/test-costs.txt 10 
+ java -jar getanotherlabel.jar data/test-categories.txt data/test-unlabeled.txt data/test-labeled.txt data/test-costs.txt 10 
 
 The outcome of the algorithm is saved in the '''results''' folder.
 

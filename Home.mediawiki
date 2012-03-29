@@ -15,3 +15,7 @@ A few key differences with the original algorithm:
 *  We compute scalar quality metrics that are based on the expected cost of the misclassifications of the workers; these metrics are normalized to be between 0 and 1, and take into consideration the different costs of the misclassification decisions.
 *  We give the ability to have fixed prior values for the categories, instead of defining the priors in a maximum likelihood manner by the data
 *  We allow the inclusion of "gold" data, which are objects that have immutable categories that are not being modified by the algorithm but are used to evaluate workers. (This makes the algorithm "semi"-supervised instead of completely unsupervised.)
+
+=== Details on Running the Algorithm ===
+
+For details on how to run the algorithm see https://github.com/ipeirotis/Get-Another-Label/wiki/How-to-Run-Get-Another-Label

@@ -1,3 +1,2 @@
-
 ###### DSaS (Dawid Skene as a Service) provides the set of web-methods which could be used for calculation and data storing.
-###### More info you can find [here](http://localhost:8080/GetAnotherLabel/rest/compute/dsas_doc)
+###### More info you can find [here](http://23.21.128.180:8080/GetAnotherLabel/rest/compute/dsas_doc)

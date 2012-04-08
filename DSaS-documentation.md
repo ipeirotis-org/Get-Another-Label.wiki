@@ -1,2 +1,4 @@
 ### DSaS documentation
-more info you can find [here](http://localhost:8080/GetAnotherLabel/rest/compute/dsas_doc)
+DSaS (Dawid Skene as a Service) provides the set of web-methods which could be used for 
+calculation and data storing.
+More info you can find [here](http://localhost:8080/GetAnotherLabel/rest/compute/dsas_doc)

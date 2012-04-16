@@ -1,6 +1,6 @@
 == Running the program ==
 
-First download the jar file from https://github.com/ipeirotis/Get-Another-Label/tree/master/lib
+First download the jar file from https://github.com/ipeirotis/Get-Another-Label/blob/master/lib/getanotherlabel-2.0.jar?raw=true
 
 To run the program, type:
 

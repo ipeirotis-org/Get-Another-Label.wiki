@@ -1,6 +1,6 @@
 == Running the program ==
 
-First download the jar file from https://github.com/ipeirotis/Get-Another-Label/blob/master/lib/getanotherlabel-2.0.jar?raw=true
+First download the jar file from https://github.com/ipeirotis/Get-Another-Label/blob/master/lib/getanotherlabel-2.1.jar?raw=true
 
 To run the program, type:
 
@@ -105,3 +105,5 @@ If we want to assign '''unequal'' costs to the misclassification decisions, we c
 === iterations ===
 
 An integer, indicating the number of rounds to run the software. Usually a small number of iterations is enough to detect the error rate of each worker. For usual quality of labels obtained through Mechanical Turk, it is typically ok to set ''iterations'' to 10.
+
+== Interpreting the output ==

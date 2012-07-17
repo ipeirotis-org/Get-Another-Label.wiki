@@ -120,6 +120,8 @@ The algorithm generates three files as output, in the results/ folder.
 
 === object-probabilities.txt === 
 
+This file contains the estimated category for each object in the dataset, together with estimates about the quality of the labeling for each example. Here is the meaning of the columns.
+
 * Object: The id of the object
 * DS_Pr[...]: The probability that the object belongs to the category, according to the Dawid-Skene algorithm
 * DS_Category: The most likely category for the object, according to the Dawid-Skene algorithm
@@ -137,11 +139,7 @@ The algorithm generates three files as output, in the results/ folder.
 * Eval_Cost_MV_Soft: The misclassification cost for this example, when we classify the object using the probabilities from DS_Pr[]. Computed from the evaluation data. 	
 * Eval_Cost_DS_Soft: The misclassification cost for this example, when we classify the object using the probabilities from MV_Pr[]. Computed from the evaluation data. 
 
+=== worker-statistics-summary.txt and worker-statistics-detail.txt ===
 
 
-priors.txt
-worker-statistics-detail
-
-worker-statistics-summary.txt
-
-=== iterations ===
+=== priors.txt===

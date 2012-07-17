@@ -1,5 +1,3 @@
-## Version Changes
-
 ### New features in Version 2.2
 
 * The program now accepts an extra parameter, evaluationdata. This file contains data about objects for which we have the correct answer, _but_ we do not pass the values of the correct labels as gold data in the algorithm. Instead these values are used purely to evaluate the performance of the algorithm in estimating the correct category label for the objects, and estimating the quality of the workers. This allows for easy execution of dry-runs to examine the performance of the algorithm on known data, before launching the system to handle unknown data and workers.

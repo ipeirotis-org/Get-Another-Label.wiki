@@ -141,5 +141,18 @@ This file contains the estimated category for each object in the dataset, togeth
 
 === worker-statistics-summary.txt and worker-statistics-detail.txt ===
 
+* Worker: The id of the worker
+* Est. Error Rate: The estimated error rate of the worker, accounting for the misclassification costs, and normalized to 100% being the error rate of classifying every object randomly, according to the priors.
+* Eval. Error Rate: The actual error rate of the worker, computed using evaluation data, accounting for the misclassification costs, and normalized to 100% being the error rate of classifying every object randomly, according to the priors.
+* Est. Quality (Expected): The estimated misclassification cost when the worker classifies an object, normalized to be between 0% and 100%. A value of 100% means the worker is perfect (zero cost). A value of 0% means that the worker adds no value and is equivalent to classifying the object randomly according to priors.
+* Est. Quality (Optimized): The estimated misclassification cost when the worker classifies an object while trying to minimize the classification cost, normalized to be between 0% and 100%. A value of 100% means the worker is perfect (zero cost). A value of 0% means that the worker adds no value and is equivalent to classifying the object randomly according to priors.
+* Eval. Quality (Expected): The actual value of the quantity "Quality (Expected)" computed using evaluation data.	
+* Eval. Quality (Optimized): The actual value of the quantity "Quality (Optimized)" computed using evaluation data.	
+* Number of Annotations: The number of objects labeled by the worker.
+* Gold Tests: Number of gold tests in the objects labeled by the worker.
+
+The "detailed" file also lists the confusion matrix for each worker, both using the estimates of the Dawid-Skene algorithm and showing the confusion matrix based on the evaluation data.
 
 === priors.txt===
+
+This file lists the estimated prior values for the different object categories as estimated by the Dawid-Skene algorithm. When the algorithm is run with fixed priors, the file simply lists the fixed prior values.

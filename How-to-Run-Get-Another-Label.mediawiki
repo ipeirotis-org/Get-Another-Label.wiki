@@ -1,14 +1,14 @@
 == Running the program ==
 
-First download the jar file from https://github.com/ipeirotis/Get-Another-Label/blob/master/lib/getanotherlabel-2.1.jar?raw=true
+First build the jar file from the source using Maven.
 
 To run the program, type:
 
- java -jar getanotherlabel.jar <categoriesfile> <inputfile> <correctfile> <costfile> <iterations> 
+ java -jar getanotherlabel.jar <categoriesfile> <inputfile> <correctfile> <costfile> <evaluation> <iterations> 
 
 If you want to use the example data that we distribute with the code, you can type:
 
- java -jar getanotherlabel.jar data/test-categories.txt data/test-unlabeled.txt data/test-labeled.txt data/test-costs.txt 10 
+ java -jar getanotherlabel.jar data/test-categories.txt data/test-unlabeled.txt data/test-labeled.txt data/test-costs.txt data/test-evaluation.txt 10 
 
 The outcome of the algorithm is saved in the '''results''' folder.
 
@@ -102,10 +102,46 @@ If we want to assign '''unequal'' costs to the misclassification decisions, we c
  porn	notporn	5
  notporn	porn	1
 
+=== evaluation ===
+
+A plain tab-separated text file containing the correct labels for (some of) the objects in the data. These evaluation labels, unlike the labels in the correctfile, do not get passed to the algorithm during execution. Instead, they are used only for evaluating the quality of the estimations about the worker quality and about the object labels. Each line has the form '''<nowiki>objectid<tab>correct_label</nowiki>''' where: 
+* ''objectid'' is the id of the object that has been labeled
+* ''correct_label'' is the correct label for objectid
+* ''<nowiki><tab></nowiki>'' is the tab character
+
+
 === iterations ===
 
 An integer, indicating the number of rounds to run the software. Usually a small number of iterations is enough to detect the error rate of each worker. For usual quality of labels obtained through Mechanical Turk, it is typically ok to set ''iterations'' to 10.
 
 == Interpreting the output ==
 
-TODO
+The algorithm generates three files as output, in the results/ folder.
+
+=== object-probabilities.txt === 
+
+* Object: The id of the object
+* DS_Pr[...]: The probability that the object belongs to the category, according to the Dawid-Skene algorithm
+* DS_Category: The most likely category for the object, according to the Dawid-Skene algorithm
+* MV_Pr[...]: The probability that the object belongs to the category, according to naive majority voting
+* MV_Category: 	The most likely category for the object, according to naive majority voting
+* DS_Exp_Cost: The estimated expected misclassification cost based on the Dawid-Skene probability estimates and misclassification costs
+* MV_Exp_Cost: The estimated expected misclassification cost based on the majority voting probability estimates and misclassification costs	
+* NoVote_Exp_Cost: The baseline expected misclassification cost when we have no voters. Acts as a baseline cost for DS_Exp_Cost and MV_Exp_Cost	
+* DS_Opt_Cost: 	The estimated misclassification cost, when we classify the object into the category with the minimum expected cost, based on the Dawid-Skene probability estimates and misclassification costs
+* MV_Opt_Cost: 	The estimated misclassification cost, when we classify the object into the category with the minimum expected cost, based on the majority voting probability estimates and misclassification costs
+* NoVote_Opt_Cost: The baseline minimum misclassification cost when we have no voters. Acts as a baseline cost for DS_Opt_Cost and MV_Opt_Cost
+* Correct_Category: The correct category for the object, if we have it from the evaluation data
+* Eval_Cost_MV_ML: The misclassification cost for this example, when we classify the object in MV_Category, computed from the evaluation data. 
+* Eval_Cost_DS_ML: The misclassification cost for this example, when we classify the object in DS_Category, computed from the evaluation data. 	
+* Eval_Cost_MV_Soft: The misclassification cost for this example, when we classify the object using the probabilities from DS_Pr[]. Computed from the evaluation data. 	
+* Eval_Cost_DS_Soft: The misclassification cost for this example, when we classify the object using the probabilities from MV_Pr[]. Computed from the evaluation data. 
+
+
+
+priors.txt
+worker-statistics-detail
+
+worker-statistics-summary.txt
+
+=== iterations ===

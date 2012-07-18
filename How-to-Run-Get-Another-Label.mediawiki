@@ -2,7 +2,9 @@
 
 Prerequisites:
 
-You'll need [hashdot|http://hashdot.sf.net/] (if Unix / Mac) or [launch4j|http://launch4j.sf.net/] installed and available from your path.
+You'll need [[hashdot|http://hashdot.sf.net/]] (if Unix / Mac) or [[launch4j|http://launch4j.sf.net/]] (Windows) installed and available from your path. 
+
+(See [[hashdot]] for Details on Unix install)
 
 Then build the jar file from the source using Maven. 
 

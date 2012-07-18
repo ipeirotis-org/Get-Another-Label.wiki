@@ -8,21 +8,19 @@ You'll need [[hashdot|http://hashdot.sf.net/]] (if Unix / Mac) or [[launch4j|htt
 
 Then build the jar file from the source using Maven. 
 
-$ mvn package launchify:create-local-stubs
+    $ mvn package launchify:create-local-stubs
 
 To run the program, type (on Unix):
 
-$ target/classes/bin/get-another-label <categoriesfile> <inputfile> <correctfile> <costfile> <evaluation> 
-  [--iterations <iterations>] [--verbose]
+    $ target/classes/bin/get-another-label [--iterations <iterations>] [--verbose] <categoriesfile> <inputfile> <correctfile> <costfile> <evaluation> 
 
 Or:
 
-> target\classes\bin\get-anotherlabel <categoriesfile> <inputfile> <correctfile> <costfile> <evaluation> 
-  [--iterations <iterations>] [--verbose]
+    > target\classes\bin\get-anotherlabel <categoriesfile> <inputfile> <correctfile> <costfile> <evaluation> [--iterations <iterations>] [--verbose]
 
 If you want to use the example data that we distribute with the code, you can type:
 
-$ target/classes/bin/get-another-label data/test-categories.txt data/test-unlabeled.txt data/test-labeled.txt data/test-costs.txt data/test-evaluation.txt
+    $ target/classes/bin/get-another-label data/test-categories.txt data/test-unlabeled.txt data/test-labeled.txt data/test-costs.txt data/test-evaluation.txt
 
 The outcome of the algorithm is saved in the '''results''' folder. 
 

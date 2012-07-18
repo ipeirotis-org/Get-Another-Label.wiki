@@ -1,16 +1,30 @@
 == Running the program ==
 
-First build the jar file from the source using Maven.
+Prerequisites:
 
-To run the program, type:
+You'll need [hashdot|http://hashdot.sf.net/] (if Unix / Mac) or [launch4j|http://launch4j.sf.net/] installed and available from your path.
 
- java -jar getanotherlabel.jar <categoriesfile> <inputfile> <correctfile> <costfile> <evaluation> <iterations> 
+Then build the jar file from the source using Maven. 
+
+$ mvn package launchify:create-local-stubs
+
+To run the program, type (on Unix):
+
+$ target/classes/bin/get-another-label <categoriesfile> <inputfile> <correctfile> <costfile> <evaluation> 
+  [--iterations <iterations>] [--verbose]
+
+Or:
+
+> target\classes\bin\get-anotherlabel <categoriesfile> <inputfile> <correctfile> <costfile> <evaluation> 
+  [--iterations <iterations>] [--verbose]
 
 If you want to use the example data that we distribute with the code, you can type:
 
- java -jar getanotherlabel.jar data/test-categories.txt data/test-unlabeled.txt data/test-labeled.txt data/test-costs.txt data/test-evaluation.txt 10 
+$ target/classes/bin/get-another-label data/test-categories.txt data/test-unlabeled.txt data/test-labeled.txt data/test-costs.txt data/test-evaluation.txt
 
-The outcome of the algorithm is saved in the '''results''' folder.
+The outcome of the algorithm is saved in the '''results''' folder. 
+
+Once you have compiled, the binary keeps absolute path references, so you can copy to a move convenient path (say, $HOME/bin)
 
 See below for the meaning of the parameters.
 

@@ -1,6 +1,6 @@
 == Running the program ==
 
-Download from [[https://github.com/ipeirotis/Get-Another-Label/downloads|Downloads]] and unpack into a local directory.
+Download the zip file from [[https://github.com/ipeirotis/Get-Another-Label/downloads]] and unpack into a local directory.
 
 To run the program, type (on Unix):
 

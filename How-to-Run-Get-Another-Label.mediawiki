@@ -4,7 +4,11 @@ Download the zip file from [[https://github.com/ipeirotis/Get-Another-Label/down
 
 To run the program, type (on Unix):
 
-    $ bin\get-another-label [--iterations <iterations>] [--verbose] <categoriesfile> <inputfile> <correctfile> <costfile> <evaluation> 
+    $ bin\get-another-label.sh [--iterations <iterations>] [--verbose] <categoriesfile> <inputfile> <correctfile> <costfile> <evaluation> 
+
+Similarly, on Windows:
+
+    $ bin\get-another-label.bat [--iterations <iterations>] [--verbose] <categoriesfile> <inputfile> <correctfile> <costfile> <evaluation> 
 
 If you want to use the example data that we distribute with the code, you can type:
 

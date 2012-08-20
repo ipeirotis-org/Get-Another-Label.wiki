@@ -12,7 +12,7 @@ Similarly, on Windows:
 
 If you want to use the example data that we distribute with the code, you can type:
 
-    $ bin\get-another-label data/test-categories.txt data/test-unlabeled.txt data/test-labeled.txt data/test-costs.txt data/test-evaluation.txt
+    $ bin\get-another-label.sh data/test-categories.txt data/test-unlabeled.txt data/test-labeled.txt data/test-costs.txt data/test-evaluation.txt
 
 The outcome of the algorithm is saved in the '''results''' folder. 
 

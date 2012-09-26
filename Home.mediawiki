@@ -18,4 +18,4 @@ A few key differences with the original algorithm:
 
 === Details on Running the Algorithm ===
 
-For details on how to run the algorithm see https://github.com/ipeirotis/Get-Another-Label/wiki/How-to-Run-Get-Another-Label
+For details on how to run the algorithm see [[How-to-Run-Get-Another-Label]]

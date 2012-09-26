@@ -4,15 +4,17 @@ Download the zip file from [[https://github.com/ipeirotis/Get-Another-Label/down
 
 To run the program, type (on Unix):
 
-    $ bin\get-another-label.sh [--iterations <iterations>] [--verbose] <categoriesfile> <inputfile> <correctfile> <costfile> <evaluation> 
+    $ bin\get-another-label.sh [--iterations <iterations>] [--verbose] [--categories <categoriesfile>] [--correct <correctfile>] [--cost <costfile>] [--eval <evaluationfile>] --input <inputfile>
 
 Similarly, on Windows:
 
-    $ bin\get-another-label.bat [--iterations <iterations>] [--verbose] <categoriesfile> <inputfile> <correctfile> <costfile> <evaluation> 
+    $ bin\get-another-label.bat [--iterations <iterations>] [--verbose] [--categories <categoriesfile>] [--correct <correctfile>] [--cost <costfile>] [--eval <evaluationfile>] --input <inputfile>
 
 If you want to use the example data that we distribute with the code, you can type:
 
-    $ bin\get-another-label.sh data/test-categories.txt data/test-unlabeled.txt data/test-labeled.txt data/test-costs.txt data/test-evaluation.txt
+    $ bin\get-another-label.sh --categories data/categories-prior.txt --correct data/gold-30items.txt --cost data/costs.txt --eval data/evaluation.txt --input data/input.txt 
+
+(Hint: Look also EngineTest.java for some other ideas)
 
 The outcome of the algorithm is saved in the '''results''' folder. 
 

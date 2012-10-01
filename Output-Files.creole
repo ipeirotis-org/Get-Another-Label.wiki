@@ -54,6 +54,22 @@ This file contains the estimated category for each object in the dataset, togeth
 
 The "detailed" file also lists the confusion matrix for each worker, both using the estimates of the Dawid-Skene algorithm and showing the confusion matrix based on the evaluation data.
 
+=== summary.txt ===
+
+Shows the summary reports (also sent to stderr when finished). Results are averaged from the values outlined in the object-probabilities.txt file (see above).
+
 === priors.txt===
 
 This file lists the estimated prior values for the different object categories as estimated by the Dawid-Skene algorithm. When the algorithm is run with fixed priors, the file simply lists the fixed prior values.
+
+=== confusion-matrix.txt ===
+
+The confusion matrices for each algorithm used.
+
+=== worker-statistics-detailed.txt ===
+
+Worker Statistics
+
+=== Worker Statistics (Summary) ===
+
+Summary of the file above.

@@ -122,43 +122,4 @@ An integer, indicating the number of rounds to run the software. Usually a small
 
 == Interpreting the output ==
 
-The algorithm generates three files as output, in the results/ folder.
-
-=== object-probabilities.txt === 
-
-This file contains the estimated category for each object in the dataset, together with estimates about the quality of the labeling for each example. Here is the meaning of the columns.
-
-* Object: The id of the object
-* DS_Pr[...]: The probability that the object belongs to the category, according to the Dawid-Skene algorithm
-* DS_Category: The most likely category for the object, according to the Dawid-Skene algorithm
-* MV_Pr[...]: The probability that the object belongs to the category, according to naive majority voting
-* MV_Category: 	The most likely category for the object, according to naive majority voting
-* DS_Exp_Cost: The estimated expected misclassification cost based on the Dawid-Skene probability estimates and misclassification costs
-* MV_Exp_Cost: The estimated expected misclassification cost based on the majority voting probability estimates and misclassification costs	
-* NoVote_Exp_Cost: The baseline expected misclassification cost when we have no voters. Acts as a baseline cost for DS_Exp_Cost and MV_Exp_Cost	
-* DS_Opt_Cost: 	The estimated misclassification cost, when we classify the object into the category with the minimum expected cost, based on the Dawid-Skene probability estimates and misclassification costs
-* MV_Opt_Cost: 	The estimated misclassification cost, when we classify the object into the category with the minimum expected cost, based on the majority voting probability estimates and misclassification costs
-* NoVote_Opt_Cost: The baseline minimum misclassification cost when we have no voters. Acts as a baseline cost for DS_Opt_Cost and MV_Opt_Cost
-* Correct_Category: The correct category for the object, if we have it from the evaluation data
-* Eval_Cost_MV_ML: The misclassification cost for this example, when we classify the object in MV_Category, computed from the evaluation data. 
-* Eval_Cost_DS_ML: The misclassification cost for this example, when we classify the object in DS_Category, computed from the evaluation data. 	
-* Eval_Cost_MV_Soft: The misclassification cost for this example, when we classify the object using the probabilities from DS_Pr[]. Computed from the evaluation data. 	
-* Eval_Cost_DS_Soft: The misclassification cost for this example, when we classify the object using the probabilities from MV_Pr[]. Computed from the evaluation data. 
-
-=== worker-statistics-summary.txt and worker-statistics-detail.txt ===
-
-* Worker: The id of the worker
-* Est. Error Rate: The estimated error rate of the worker, accounting for the misclassification costs, and normalized to 100% being the error rate of classifying every object randomly, according to the priors.
-* Eval. Error Rate: The actual error rate of the worker, computed using evaluation data, accounting for the misclassification costs, and normalized to 100% being the error rate of classifying every object randomly, according to the priors.
-* Est. Quality (Expected): The estimated misclassification cost when the worker classifies an object, normalized to be between 0% and 100%. A value of 100% means the worker is perfect (zero cost). A value of 0% means that the worker adds no value and is equivalent to classifying the object randomly according to priors.
-* Est. Quality (Optimized): The estimated misclassification cost when the worker classifies an object while trying to minimize the classification cost, normalized to be between 0% and 100%. A value of 100% means the worker is perfect (zero cost). A value of 0% means that the worker adds no value and is equivalent to classifying the object randomly according to priors.
-* Eval. Quality (Expected): The actual value of the quantity "Quality (Expected)" computed using evaluation data.	
-* Eval. Quality (Optimized): The actual value of the quantity "Quality (Optimized)" computed using evaluation data.	
-* Number of Annotations: The number of objects labeled by the worker.
-* Gold Tests: Number of gold tests in the objects labeled by the worker.
-
-The "detailed" file also lists the confusion matrix for each worker, both using the estimates of the Dawid-Skene algorithm and showing the confusion matrix based on the evaluation data.
-
-=== priors.txt===
-
-This file lists the estimated prior values for the different object categories as estimated by the Dawid-Skene algorithm. When the algorithm is run with fixed priors, the file simply lists the fixed prior values.
+See [[Output Files]]

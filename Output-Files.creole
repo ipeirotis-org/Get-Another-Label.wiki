@@ -9,8 +9,8 @@ This file contains the estimated category for each object in the dataset, togeth
 |Correct_Category                         |Correct Category (subject to evaluation data availability)
 |DS_MaxLikelihood_Category                |Most Likely Category, according to DawidSkene
 |MV_MaxLikelihood_Category                |Most Likely Category, according to Majority Voting Algorithm
-|MV_MinCost_Category                      |
-|DS_MinCost_Category                      |
+|MV_MinCost_Category                      | TODO Fill this data
+|DS_MinCost_Category                      | TODO Fill this data
 |DS_Pr[...]                               |The probability that the object belongs to the category, according to the Dawid-Skene algorithm
 |MV_Pr[...]                               |The probability that the object belongs to the category, according to naive majority voting
 |DataCost_Estm_DS_Exp                     |Estimated classification cost (DS_Exp metric)

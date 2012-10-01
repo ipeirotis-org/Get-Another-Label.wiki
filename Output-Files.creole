@@ -1,4 +1,3 @@
-
 The algorithm generates several files as output, in the results/ folder.
 
 === object-probabilities.txt === 
@@ -7,22 +6,39 @@ This file contains the estimated category for each object in the dataset, togeth
 
 |=Field                                   |=Meaning
 |Object                                   |Object Id
+|Correct_Category                         |Correct Category (subject to evaluation data availability)
+|DS_MaxLikelihood_Category                |Most Likely Category, according to DawidSkene
+|MV_MaxLikelihood_Category                |Most Likely Category, according to Majority Voting Algorithm
+|MV_MinCost_Category                      |
+|DS_MinCost_Category                      |
 |DS_Pr[...]                               |The probability that the object belongs to the category, according to the Dawid-Skene algorithm
 |MV_Pr[...]                               |The probability that the object belongs to the category, according to naive majority voting
-|MV_Category                              |The most likely category for the object, according to naive majority voting
-|DS_Exp_Cost                              |The estimated expected misclassification cost based on the Dawid-Skene probability estimates and misclassification costs
-
-
-* MV_Exp_Cost: The estimated expected misclassification cost based on the majority voting probability estimates and misclassification costs	
-* NoVote_Exp_Cost: The baseline expected misclassification cost when we have no voters. Acts as a baseline cost for DS_Exp_Cost and MV_Exp_Cost	
-* DS_Opt_Cost: 	The estimated misclassification cost, when we classify the object into the category with the minimum expected cost, based on the Dawid-Skene probability estimates and misclassification costs
-* MV_Opt_Cost: 	The estimated misclassification cost, when we classify the object into the category with the minimum expected cost, based on the majority voting probability estimates and misclassification costs
-* NoVote_Opt_Cost: The baseline minimum misclassification cost when we have no voters. Acts as a baseline cost for DS_Opt_Cost and MV_Opt_Cost
-* Correct_Category: The correct category for the object, if we have it from the evaluation data
-* Eval_Cost_MV_ML: The misclassification cost for this example, when we classify the object in MV_Category, computed from the evaluation data. 
-* Eval_Cost_DS_ML: The misclassification cost for this example, when we classify the object in DS_Category, computed from the evaluation data. 	
-* Eval_Cost_MV_Soft: The misclassification cost for this example, when we classify the object using the probabilities from DS_Pr[]. Computed from the evaluation data. 	
-* Eval_Cost_DS_Soft: The misclassification cost for this example, when we classify the object using the probabilities from MV_Pr[]. Computed from the evaluation data. 
+|DataCost_Estm_DS_Exp                     |Estimated classification cost (DS_Exp metric)
+|DataCost_Estm_MV_Exp                     |Estimated classification cost (MV_Exp metric)
+|DataCost_Estm_NoVote_Exp                 |Baseline classification cost (random spammer)
+|DataCost_Estm_DS_Min                     |Estimated classification cost (DS_Min metric)
+|DataCost_Esm_MV_Min                      |Estimated classification cost (MV_Min metric)
+|DataCost_Estm_DS_ML                      |Estimated classification cost (DS_ML metric)
+|DataCost_Estm_MV_ML                      |Estimated classification cost (MV_ML metric)
+|DataCost_Estm_NoVote_Min                 |Baseline classification cost (strategic spammer)
+|DataQuality_Estm_DS_Exp                  |Estimated data quality, EM algorithm, soft label
+|DataQuality_Estm_MV_Exp                  |Estimated data quality, naive soft label
+|DataQuality_Estm_DS_Min                  |Estimated data quality, EM algorithm, mincost
+|DataQuality_Estm_MV_Min                  |Estimated data quality, naive mincost label
+|DataQuality_Estm_DS_ML                   |Estimated data quality, EM algorithm, maximum likelihood
+|DataQuality_Estm_MV_ML                   |Estimated data quality, naive majority label
+|DataCost_Eval_MV_ML                      |Actual classification cost for majority vote classification
+|DataCost_Eval_DS_ML                      |Actual classification cost for EM, maximum likelihood classification
+|DataCost_Eval_MV_Soft                    |Actual classification cost for naive soft-label classification
+|DataCost_Eval_DS_Soft                    |Actual classification cost for EM, soft-label classification
+|DataCost_Eval_MV_Min                     |Actual classification cost for naive min-cost classification
+|DataCost_Eval_DS_Min                     |Actual classification cost for EM, min-cost classification
+|DataQuality_Eval_DS_ML                   |Actual data quality, EM algorithm, maximum likelihood
+|DataQuality_Eval_DS_Min                  |Actual data quality, EM algorithm, mincost
+|DataQuality_Eval_DS_Soft                 |Actual data quality, EM algorithm, soft label
+|DataQuality_Eval_MV_ML                   |Actual data quality, naive majority label
+|DataQuality_Eval_MV_Min                  |Actual data quality, naive mincost label
+|DataQuality_Eval_MV_Soft                 |Actual data quality, naive soft label
 
 === worker-statistics-summary.txt and worker-statistics-detail.txt ===
 

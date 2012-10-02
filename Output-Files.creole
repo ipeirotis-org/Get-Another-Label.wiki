@@ -42,6 +42,8 @@ This file contains the estimated category for each object in the dataset, togeth
 
 === worker-statistics-summary.txt ===
 
+Average of the following metrics:
+
 |= Field | Description
 |Worker|The id of the worker
 |Est. Error Rate|The estimated error rate of the worker, accounting for the misclassification costs, and normalized to 100% being the error rate of classifying every object randomly, according to the priors.
@@ -55,7 +57,7 @@ This file contains the estimated category for each object in the dataset, togeth
 
 === worker-statistics-detail.txt ===
 
-The "detailed" file also lists the confusion matrix for each worker, both using the estimates of the Dawid-Skene algorithm and showing the confusion matrices (for each algorithm) based on the evaluation data.
+Same as above, but individually. It also lists the confusion matrix for each worker, both using the estimates of the Dawid-Skene algorithm and showing the confusion matrices based on the evaluation data.
 
 === summary.txt ===
 

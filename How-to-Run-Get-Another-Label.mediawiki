@@ -14,7 +14,7 @@ If you want to use the example data that we distribute with the code, you can ty
 
     $ bin/get-another-label.sh --categories data/categories-prior.txt --correct data/gold-30items.txt --cost data/costs.txt --eval data/evaluation.txt --input data/input.txt 
 
-(Hint: Look also EngineTest.java for some other ideas)
+(Hint: Look also [https://github.com/ipeirotis/Get-Another-Label/blob/master/src/test/java/com/ipeirotis/gal/EngineTest.java EngineTest.java] for some other ideas)
 
 == Interpreting the output ==
 

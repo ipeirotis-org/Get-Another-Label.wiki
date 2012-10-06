@@ -4,11 +4,11 @@ Download the zip file from [[https://github.com/ipeirotis/Get-Another-Label/down
 
 To run the program, type (on Unix):
 
-    $ bin/get-another-label.sh [--iterations <iterations>] [--verbose] [--categories <categoriesfile>] [--correct <correctfile>] [--cost <costfile>] [--eval <evaluationfile>] --input <inputfile>
+    $ bin/get-another-label.sh [--iterations <iterations>] [--verbose] [--correct <correctfile>] [--cost <costfile>] [--eval <evaluationfile>] --categories <categoriesfile> --input <inputfile>
 
 Similarly, on Windows:
 
-    $ bin\get-another-label.bat [--iterations <iterations>] [--verbose] [--categories <categoriesfile>] [--correct <correctfile>] [--cost <costfile>] [--eval <evaluationfile>] --input <inputfile>
+    $ bin\get-another-label.bat [--iterations <iterations>] [--verbose] [--correct <correctfile>] [--cost <costfile>] [--eval <evaluationfile>] --categories <categoriesfile> --input <inputfile>
 
 If you want to use the example data that we distribute with the code, you can type:
 
@@ -18,6 +18,8 @@ If you want to use the example data that we distribute with the code, you can ty
 
 The outcome of the algorithm is saved in the '''results''' folder. 
 
+
+See [[Input Files]]
 
 
 == Interpreting the output ==

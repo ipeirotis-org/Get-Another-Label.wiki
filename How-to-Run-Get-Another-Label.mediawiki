@@ -16,12 +16,10 @@ If you want to use the example data that we distribute with the code, you can ty
 
 (Hint: Look also EngineTest.java for some other ideas)
 
-The outcome of the algorithm is saved in the '''results''' folder. 
+== Interpreting the output ==
 
-
-See [[Input Files]]
-
+See [[Input Files]] for a detailed description of the files that are needed for the execution.
 
 == Interpreting the output ==
 
-See [[Output Files]]
+The outcome of the algorithm is saved in the '''results''' folder.  See [[Output Files]] for a detailed description of the files in there.

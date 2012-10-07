@@ -4,15 +4,15 @@ Download the zip file from [[https://github.com/ipeirotis/Get-Another-Label/down
 
 To run the program, type (on Unix):
 
-    $ bin/get-another-label.sh [--iterations <iterations>] [--verbose] [--correct <correctfile>] [--cost <costfile>] [--eval <evaluationfile>] --categories <categoriesfile> --input <inputfile>
+    $ bin/get-another-label.sh [--iterations <iterations>] [--epsilon <epsilon>] [--verbose] [--gold <goldfile>] [--cost <costfile>] [--eval <evaluationfile>] --categories <categoriesfile> --input <inputfile>
 
 Similarly, on Windows:
 
-    $ bin\get-another-label.bat [--iterations <iterations>] [--verbose] [--correct <correctfile>] [--cost <costfile>] [--eval <evaluationfile>] --categories <categoriesfile> --input <inputfile>
+    $ bin\get-another-label.bat [--iterations <iterations>] [--epsilon <epsilon>] [--verbose] [--gold <goldfile>] [--cost <costfile>] [--eval <evaluationfile>] --categories <categoriesfile> --input <inputfile>
 
 If you want to use the example data that we distribute with the code, you can type:
 
-    $ bin/get-another-label.sh --categories data/categories-prior.txt --correct data/gold-30items.txt --cost data/costs.txt --eval data/evaluation.txt --input data/input.txt 
+    $ bin/get-another-label.sh --categories data/categories-prior.txt --gold data/gold-30items.txt --cost data/costs.txt --eval data/evaluation.txt --input data/input.txt 
 
 (Hint: Look also [https://github.com/ipeirotis/Get-Another-Label/blob/master/src/test/java/com/ipeirotis/gal/EngineTest.java EngineTest.java] for some other ideas)
 

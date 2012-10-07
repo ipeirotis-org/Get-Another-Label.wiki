@@ -12,9 +12,9 @@ Similarly, on Windows:
 
 If you want to use the example data that we distribute with the code, you can type:
 
-    $ bin/get-another-label.sh --categories data/categories-prior.txt --gold data/gold-30items.txt --cost data/costs.txt --eval data/evaluation.txt --input data/input.txt 
+    $ bin/get-another-label.sh --categories data/BarzanMozafari/categories-prior.txt --input data/BarzanMozafari/input.txt --gold data/BarzanMozafari/gold-30items.txt --cost data/BarzanMozafari/costs.txt --eval data/BarzanMozafari/evaluation.txt 
 
-(Hint: Look also [https://github.com/ipeirotis/Get-Another-Label/blob/master/src/test/java/com/ipeirotis/gal/EngineTest.java EngineTest.java] for some other ideas)
+Special thanks to Barzan Mozafari for providing the data set, which contains 5000 labels, and 1000 data points, each together with its correct classification.
 
 == Input parameters ==
 

@@ -53,11 +53,11 @@ For example, if we have five workers that label websites as porn or not, then th
  worker5	http://youporn.com	notporn
  worker5	http://yahoo.com	porn
 
-=== correctfile ===
+=== goldfile ===
 
-A plain tab-separated text file containing the correct labels for some of the objects in the data. Having some pre-labeled data helps in better estimating the quality of the workers and, in turn, the correct labels for the objects for which we do not have the correct label. Each line has the form '''<nowiki>objectid<tab>correct_label</nowiki>''' where: 
+A plain tab-separated text file containing the correct labels for some of the objects in the data. Having some pre-labeled data helps in better estimating the quality of the workers and, in turn, the correct labels for the objects for which we do not have the correct label. Each line has the form '''<nowiki>objectid<tab>gold_label</nowiki>''' where: 
 * ''objectid'' is the id of the object that has been labeled
-* ''correct_label'' is the correct label for objectid
+* ''gold_label'' is the correct label for objectid
 * ''<nowiki><tab></nowiki>'' is the tab character
 
 For example, if we checked the first two URLs from the site above and we have an authoritative judgement about their category, we can have a file such as this:
@@ -90,7 +90,7 @@ If we want to assign '''unequal'' costs to the misclassification decisions, we c
 
 === evaluation ===
 
-A plain tab-separated text file containing the correct labels for (some of) the objects in the data. These evaluation labels, unlike the labels in the correctfile, do not get passed to the algorithm during execution. Instead, they are used only for evaluating the quality of the estimations about the worker quality and about the object labels. Each line has the form '''<nowiki>objectid<tab>correct_label</nowiki>''' where: 
+A plain tab-separated text file containing the correct labels for (some of) the objects in the data. These evaluation labels, unlike the labels in the goldfile, ''do not get passed to the algorithm during execution''. Instead, they are used only for evaluating the quality of the estimations about the worker quality and about the object labels. Each line has the form '''<nowiki>objectid<tab>correct_label</nowiki>''' where: 
 * ''objectid'' is the id of the object that has been labeled
 * ''correct_label'' is the correct label for objectid
 * ''<nowiki><tab></nowiki>'' is the tab character
@@ -98,4 +98,11 @@ A plain tab-separated text file containing the correct labels for (some of) the 
 
 === iterations ===
 
-An integer, indicating the number of rounds to run the software. Usually a small number of iterations is enough to detect the error rate of each worker. For usual quality of labels obtained through Mechanical Turk, it is typically ok to set ''iterations'' to 10.
+An integer, indicating the ''maximum'' number of iterations to run the EM algorithm. Usually a small number of iterations is enough to detect the error rate of each worker. The default value is 50. Typically, there is no need to change this variable.
+
+
+=== epsilon ===
+
+A decimal number, indicating what the difference between the log-likelihood should be for the algorithm to stop iterating the EM algorithm. The default value is 10E-6 (i.e., 0.00001). Typically, there is no need to change this variable.
+
+''maximum'' number of iterations to run the EM algorithm. Usually a small number of iterations is enough to detect the error rate of each worker. The default value is 50. Typically, there is no need to change this variable.

@@ -16,9 +16,9 @@ If you want to use the example data that we distribute with the code, you can ty
 
 (Hint: Look also [https://github.com/ipeirotis/Get-Another-Label/blob/master/src/test/java/com/ipeirotis/gal/EngineTest.java EngineTest.java] for some other ideas)
 
-== Interpreting the output ==
+== Input parameters ==
 
-See [[Input Files]] for a detailed description of the files that are needed for the execution.
+See [[Input Files]] for a detailed description of the parameters.
 
 == Interpreting the output ==
 

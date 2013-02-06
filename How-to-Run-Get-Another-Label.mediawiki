@@ -8,11 +8,16 @@ To run the program, type (on Unix):
 
 Similarly, on Windows:
 
-    $ bin\get-another-label.bat [--iterations <iterations>] [--epsilon <epsilon>] [--verbose] [--gold <goldfile>] [--cost <costfile>] [--eval <evaluationfile>] --categories <categoriesfile> --input <inputfile>
+    C:\> bin\get-another-label.bat [--iterations <iterations>] [--epsilon <epsilon>] [--verbose] [--gold <goldfile>] [--cost <costfile>] [--eval <evaluationfile>] --categories <categoriesfile> --input <inputfile>
 
 If you want to use the example data that we distribute with the code, you can type:
 
     $ bin/get-another-label.sh --categories data/BarzanMozafari/categories-prior.txt --input data/BarzanMozafari/input.txt --gold data/BarzanMozafari/gold-30items.txt --cost data/BarzanMozafari/costs.txt --eval data/BarzanMozafari/evaluation.txt 
+
+Similarly, on Windows:
+
+    C:\> bin\get-another-label.bat --categories data\BarzanMozafari\categories-prior.txt --input data\BarzanMozafari\input.txt --gold data/BarzanMozafari\gold-30items.txt --cost data\BarzanMozafari\costs.txt --eval data/BarzanMozafari\evaluation.txt 
+
 
 Special thanks to [http://people.csail.mit.edu/barzan/ Barzan Mozafari] for providing the data set, which contains 5000 labels, and 1000 data points, each together with its correct classification. This allows to run the code with the --eval function and report back the accuracy of the estimation both in terms of data quality but also in  terms of worker quality.
 

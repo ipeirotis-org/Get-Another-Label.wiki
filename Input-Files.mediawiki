@@ -68,7 +68,7 @@ For example, if we checked the first two URLs from the site above and we have an
 Note that it is '''not''' necessary to have any data in this file.
 === costfile ===
 
-AA plain tab-separated text file the classification costs of classifying an object that belongs to a category A into a category B. Each line has the form '''<nowiki>correct_class<tab>classified_class<tab>classification_cost</nowiki>''' where: 
+A plain tab-separated text file the classification costs of classifying an object that belongs to a category A into a category B. Each line has the form '''<nowiki>correct_class<tab>classified_class<tab>classification_cost</nowiki>''' where: 
 * ''correct_class'' is the correct class of the object
 * ''classified_class'' is the class in which the object is classified
 * ''classification_cost'' is the cost of classifying an object from `correct_class` into `classified_class`
@@ -104,5 +104,3 @@ An integer, indicating the ''maximum'' number of iterations to run the EM algori
 === epsilon ===
 
 A decimal number, indicating what the difference between the log-likelihood should be for the algorithm to stop iterating the EM algorithm. The default value is 10E-6 (i.e., 0.00001). Typically, there is no need to change this variable.
-
-''maximum'' number of iterations to run the EM algorithm. Usually a small number of iterations is enough to detect the error rate of each worker. The default value is 50. Typically, there is no need to change this variable.

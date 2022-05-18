@@ -2,7 +2,7 @@ The algorithm generates several files as output, in the results/ folder.
 
 === object-probabilities.txt === 
 
-This file contains the estimated category for each object in the dataset, together with estimates about the quality of the labeling for each example. Here is the meaning of the columns. (Note: references to DS and the Dawid-Skene algorithm reference the DS variant implemented by Get-Another-Label. [[https://dl.acm.org/doi/10.1145/1837885.1837906|See original workshop paper]])
+This file contains the estimated category for each object in the dataset, together with estimates about the quality of the labeling for each example. Here is the meaning of the columns. (Note: references to DS and the Dawid-Skene algorithm reference the DS variant implemented by Get-Another-Label. [[See original workshop paper|https://dl.acm.org/doi/10.1145/1837885.1837906]])
 
 |=Field                                   |=Meaning
 |Object                                   |Object Id
